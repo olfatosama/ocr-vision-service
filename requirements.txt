@@ -1,0 +1,23 @@
+# Core API
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+
+# OCR
+pytesseract==0.3.10
+Pillow>=10.2.0
+pdf2image==1.16.3
+PyMuPDF>=1.24.0  # Updated for Python 3.13 compatibility (pre-built wheels)
+
+# Embeddings
+sentence-transformers>=2.7.0  # Updated for compatibility with newer huggingface_hub
+chromadb>=0.5.0  # Updated for Python 3.13 compatibility (includes pre-built wheels)
+
+# Vision Models
+transformers>=4.40.0  # Updated for Python 3.13 compatibility (includes tokenizers with pre-built wheels)
+torch>=2.6.0  # Updated for Python 3.13 compatibility
+torchvision>=0.21.0  # Updated to match torch version
+
+# Additional dependencies
+numpy>=1.26.0
+requests>=2.32.3
